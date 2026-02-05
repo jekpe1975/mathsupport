@@ -8,7 +8,12 @@
   <meta http-equiv="X-Content-Type-Options" content="nosniff" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="shortcut icon" id="tab-favicon" href="favicon.png" />
-  <title id="t">Home</title>
+  <title id="t">MTI BP - Settings</title>
+  <script>
+    if (!localStorage.getItem("mti_bp_authenticated")) {
+      window.location.href = "/login";
+    }
+  </script>
   <link rel="stylesheet" id="global" href="/assets/css/global.css?v=6" />
   <link rel="stylesheet" href="/assets/css/container.css?v=2" />
   <link rel="stylesheet" href="/assets/css/nav.css?v=01" />
@@ -212,8 +217,13 @@
         </select>
       </div>
       <div class="settings-card">
+        <h3>Account</h3>
+        <p>Logout from your MTI BP account.</p>
+        <button class="key-button" onclick="logout()">Logout</button>
+      </div>
+      <div class="settings-card">
         <h3>Save Data Management</h3>
-        <p>Export your Interstellar data on this site and import it on another site.
+        <p>Export your MTI BP data on this site and import it on another site.
           This is useful because this site might be blocked in the future,
           but you don't want to lose your save data.
         </p>
@@ -223,14 +233,11 @@
       </div>
       <div class="settings-card">
         <h3>Information</h3>
-        <p>Version: v5.2.6</p>
-        <p id="last-updated">Last Updated: October 2nd, 2024</p>
+        <p>MTI BP - Made by AJ</p>
+        <p>Version: v1.0.0</p>
+        <p id="last-updated">Last Updated: February 5th, 2026</p>
         <p>
-          Questions? Join our
-          <a href="https://discord.gg/interstellar">Discord community</a>,
-          email us at
-          <a href="mailto:hello@gointerstellar.app">hello@gointerstellar.app</a>, or
-          <a href="https://docs.gointerstellar.app/faq">check our FAQ</a>!
+          Powered by Interstellar Network
         </p>
       </div>
     </div>

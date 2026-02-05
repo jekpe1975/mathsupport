@@ -3,28 +3,28 @@
 
 :root {
    /* Background Variables */
-   --background-image: url("/./assets/media/background/full-main.png"); /* Background Image */
+   --background-image: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #7e22ce 100%); /* Background Image */
    --backdrop-filter: blur(10px) brightness(80%); /* Nav Backdrop filter */
-   --background-nav: rgba(255, 255, 255, 0.02); /* Nav Background */
-   --background-color: #222; /* Main Background Color */
-   --background-input: #4545459e; /* Input Field Background Color */
-   --background-column: #353535; /* Background for Apps Container */
-   --background-settings: #2a2a2a; /* Settings Card Background */
-   --background-buttons: #333; /* Button Background Color */
-   --tab-active-background: #444; /* Accent Color for Tabs */
+   --background-nav: rgba(59, 130, 246, 0.1); /* Nav Background */
+   --background-color: #1e3c72; /* Main Background Color */
+   --background-input: rgba(59, 130, 246, 0.3); /* Input Field Background Color */
+   --background-column: rgba(59, 130, 246, 0.2); /* Background for Apps Container */
+   --background-settings: rgba(59, 130, 246, 0.15); /* Settings Card Background */
+   --background-buttons: rgba(59, 130, 246, 0.3); /* Button Background Color */
+   --tab-active-background: rgba(59, 130, 246, 0.4); /* Accent Color for Tabs */
    --tab-inactive-background: ; /* Background Color for Tabs Not In Use */
-   --slider-active-background: #4caf50; /* Active Slider Background Color */
-   --slider-inactive-background: #ccc; /*  Slider Background Color */
+   --slider-active-background: #3b82f6; /* Active Slider Background Color */
+   --slider-inactive-background: rgba(255, 255, 255, 0.3); /*  Slider Background Color */
    --nav-image: url("/./assets/media/favicon/main.png"); /* Nav Logo */
    /* Text Variables */
    --text-primary: #fff; /* Primary Text Color */
-   --text-dark: #555; /* Dark Text Color for Error Page, Scrollbar, and Particles */
-   --text-placeholder: #aaa; /* Placeholder Text Color */
+   --text-dark: #60a5fa; /* Dark Text Color for Error Page, Scrollbar, and Particles */
+   --text-placeholder: #bfdbfe; /* Placeholder Text Color */
    /* Other Variables */
-   --save-button: #4caf50; /* Save Button, Typically Green */
-   --reset-button: #f44336; /* Reset Button, Typically Red */
-   --import-button: #009688; /* Import Button, Typically Teal */
-   --export-button: #ea76cb; /* Export Button, Typically Pink */
+   --save-button: #3b82f6; /* Save Button, Typically Green */
+   --reset-button: #ef4444; /* Reset Button, Typically Red */
+   --import-button: #06b6d4; /* Import Button, Typically Teal */
+   --export-button: #a855f7; /* Export Button, Typically Pink */
 }
 
 ::-webkit-scrollbar {

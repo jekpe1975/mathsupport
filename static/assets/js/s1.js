@@ -432,3 +432,10 @@ function importSaveData() {
   };
   input.click();
 }
+
+function logout() {
+  if (confirm("Are you sure you want to logout?")) {
+    localStorage.removeItem("mti_bp_authenticated");
+    window.location.href = "/login";
+  }
+}

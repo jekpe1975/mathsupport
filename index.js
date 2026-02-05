@@ -99,7 +99,9 @@ const routes = [
   { path: "/play.html", file: "games.html" },
   { path: "/c", file: "settings.html" },
   { path: "/d", file: "tabs.html" },
-  { path: "/", file: "index.html" },
+  { path: "/home", file: "index.html" },
+  { path: "/login", file: "login.html" },
+  { path: "/", file: "login.html" },
 ];
 
 // biome-ignore lint: idk
